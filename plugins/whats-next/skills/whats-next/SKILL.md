@@ -72,8 +72,8 @@ gh project item-list 1 --owner Merchandising-Solutions --format json --limit 100
 ```
 
 - `kind: "issue"`, `ref` = `<repo>#<n>` (e.g. `work#42`).
-- Urgency from labels: `urgent` 9; else `priority-highest` 7 / `priority-high` 6 /
-  `priority-medium` 4 / `priority-low` 2 / none 3. `+1` if the project Status is
+- Urgency from labels: `urgent` 9; else `priority-1-highest` 7 / `priority-2-high` 6 /
+  `priority-3-medium` 4 / `priority-4-low` 2 / none 3. `+1` if the project Status is
   `In progress`; drop the item if it is `Done`.
 - Mentions: `gh search issues --mentions @me --state open --owner Merchandising-Solutions
   --updated ">=<14 days ago>"` → urgency 2, unless already listed.
@@ -160,7 +160,7 @@ Next: <action verb> <ref> — <one-line why>
   M2  Revisit copy-skip question                   no date · keep on radar
 
 🎫 Issues (N assigned)
-  work#42   Pareto sweep …                          priority-medium · In progress · 3d
+  work#42   Pareto sweep …                          priority-3-medium · In progress · 3d
   appretio#2482  Consistent design …                urgent · Backlog · 1d
 
 🌿 Local (N items)
@@ -186,7 +186,7 @@ Pick the closing-question verb from the top item's state:
 | PR draft, green | flip to ready | drop |
 | Task in_progress | continue | pause / drop |
 | Memory due-today | act now | reschedule / drop |
-| Issue urgent / priority-high+ | look at the issue | reassign / comment / drop |
+| Issue urgent / priority-2-high+ | look at the issue | reassign / comment / drop |
 | Circle-back captured | revisit | reschedule / convert to task / drop |
 | Carried-over handoff item | pick up | promote to task / drop |
 | Git uncommitted | commit or stash | drop |

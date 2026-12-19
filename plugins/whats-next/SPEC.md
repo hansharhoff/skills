@@ -174,7 +174,7 @@ score = urgency × recency_multiplier × dependency_multiplier
 | `pr` | 8 if green + unreviewed + blocks another open item; 7 if green + unreviewed; 6 if green + changes-requested (your action); 5 if green + draft (your flip); 4 if pending CI; 2 default open |
 | `task` | 7 `in_progress`; 4 `pending` unblocked; 0 `pending` blocked |
 | `memory_scheduled` | 9 overdue; 7 due today; 4 due this week; 2 future |
-| `issue` | `urgent` 9; else `priority-highest` 7 / `-high` 6 / `-medium` 4 / `-low` 2 / none 3; +1 if project Status `In progress`; recent mention 2 |
+| `issue` | `urgent` 9; else `priority-1-highest` 7 / `-2-high` 6 / `-3-medium` 4 / `-4-low` 2 / none 3; +1 if project Status `In progress`; recent mention 2 |
 | `git` | uncommitted on PR branch 4; uncommitted otherwise 2; unpushed commits 3 |
 | `open_question` | captured ≤ 7 days ago: 3; older: 5 (forgotten penalty) |
 
@@ -219,7 +219,7 @@ Next: <action verb> <ref> — <one-line why>
   M2  Revisit copy-skip question                   no date · keep on radar
 
 🎫 Issues (N assigned)
-  work#42   Pareto sweep …                          priority-medium · In progress · 3d
+  work#42   Pareto sweep …                          priority-3-medium · In progress · 3d
 
 🌿 Local (N items)             ← only if non-empty
   G1  uncommitted on feat/pareto-viewer-tab        3 files · likely WIP
